@@ -1,39 +1,93 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bisma Rafaqat - Portfolio</title>
 <style>
-body{font-family:Arial;background:#ffeef5;margin:0;padding:15px}
-.card{background:white;max-width:500px;margin:auto;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px pink;animation:slide 1s}
-@keyframes slide{from{transform:translateY(50px);opacity:0}to{transform:translateY(0);opacity:1}}
-.top{background:#ff4d8d;color:white;text-align:center;padding:25px;animation:zoom 1.2s}
-@keyframes zoom{from{transform:scale(0.8);opacity:0}to{transform:scale(1);opacity:1}}
-.top img{width:130px;height:130px;border-radius:50%;border:4px solid white;object-fit:cover}
-h1{margin:10px 0 0}
-.box{padding:20px}
-h2{color:#ff4d8d;border-bottom:2px solid #ff4d8d;padding-bottom:5px}
-.skill{background:#ffeef5;padding:8px;margin:5px 0;border-radius:10px;animation:slide 1.5s}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0b1030;color:#fff;overflow-x:hidden}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;position:fixed;top:0;width:100%;background:rgba(11,16,48,.95);z-index:100}
+nav .logo{font-size:20px;font-weight:700}
+nav .links a{color:#ccc;text-decoration:none;margin:0 14px;font-size:14px}
+nav .links a.active{color:#c084fc}
+.pill{background:#d8a7ff;color:#2a1040;padding:10px 22px;border-radius:25px;text-decoration:none;font-size:14px;font-weight:600}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:150px 7% 90px;min-height:100vh}
+.hero h1{font-size:72px;line-height:.95;font-weight:900}
+.hero .sub{color:#d8a7ff;font-weight:700;margin:18px 0 10px}
+.hero p{color:#b8bdd6;max-width:500px;line-height:1.6;font-size:15px}
+.hero-btns{margin-top:25px;display:flex;gap:15px;align-items:center}
+.hero-btns a:last-child{color:#fff}
+.photo{width:330px;height:430px;border-radius:170px 170px 20px 20px;background:linear-gradient(180deg,#a78bfa,#3b82f6);display:flex;align-items:center;justify-content:center;font-size:120px;overflow:hidden;flex-shrink:0}
+.photo img{width:100%;height:100%;object-fit:cover}
+section{padding:80px 7%}
+h2{font-size:48px}
+h2 span{color:#c084fc}
+.muted{color:#aab0cc;line-height:1.7}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.card{background:#151a45;padding:26px;border-radius:16px}
+.tag{display:inline-block;background:#232a5e;padding:6px 14px;border-radius:20px;font-size:12px;margin:4px 3px}
+input,textarea{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:none;background:#1d2450;color:#fff}
+footer{text-align:center;padding:35px;color:#888;font-size:13px}
+@media(max-width:800px){.hero{flex-direction:column;text-align:center;padding-top:120px}.hero h1{font-size:52px}.photo{width:260px;height:330px;margin-top:35px}.grid{grid-template-columns:1fr}nav .links{display:none}}
 </style>
 </head>
 <body>
-<div class="card">
-<div class="top">
-<img src="bisma.jpeg">
-<h1>Bisma</h1>
-<p>Student | Zafarwal</p>
+<nav><div class="logo">Bisma Rafaqat</div><div class="links"><a href="#" class="active">About</a><a href="#projects">Projects</a><a href="#journey">My Journey</a><a href="#contact">Contact</a></div><a class="pill" href="#contact">Get In Touch</a></nav>
+
+<div class="hero">
+<div>
+<h1>Bisma<br>Rafaqat</h1>
+<div class="sub">BS Computer Science Student & Creative Web Developer</div>
+<p>I'm a BS Computer Science student who enjoys turning ideas into functional digital experiences with modern web technologies and AI.</p>
+<div class="hero-btns"><a class="pill" href="#contact">Download CV</a><a href="#contact">Work With Me →</a></div>
 </div>
-<div class="box">
-<h2>About Me</h2>
-<p>I am a hardworking and honest student. I want to learn new skills.</p>
-<h2>Education</h2>
-<p>Matric - Zafarwal</p>
-<h2>Skills</h2>
-<div class="skill">✨ Communication</div>
-<div class="skill">✨ Computer Basics</div>
-<div class="skill">✨ Hardworking</div>
-<h2>Contact</h2>
-<p>📍 Zafarwal, Punjab</p>
+<div class="photo">👩‍💻</div>
+</div>
+
+<section>
+<h2>About <span>Me.</span></h2>
+<div class="grid">
+<div class="photo" style="width:100%;height:360px">👩‍💻</div>
+<div>
+<p class="muted">Hi, I'm Bisma Rafaqat, a BS Computer Science student. I work with modern web technologies, building responsive interfaces, learning backend development and exploring AI tools.</p><br>
+<p class="muted">Through practice projects and continuous learning, I enjoy turning ideas into real, working websites and improving the quality of my work every day.</p><br>
+<div class="card"><b>CODE STACK</b><br><br><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">GitHub</span></div>
+<div class="card"><b>PHILOSOPHY</b><br><br><span class="muted">Learn. Build. Understand. Improve.</span></div>
 </div>
 </div>
+</section>
+
+<section id="projects">
+<h2>Projects.</h2>
+<p class="muted">A curated showcase of my web applications and practice projects.</p>
+<div class="grid">
+<div class="card"><small style="color:#c084fc">PROJECT // 01</small><h3 style="margin:12px 0">Personal Portfolio Website</h3><p class="muted">A modern responsive portfolio to showcase my skills, projects and journey.</p><br><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+<div class="card"><small style="color:#c084fc">PROJECT // 02</small><h3 style="margin:12px 0">Student Management System</h3><p class="muted">A simple system to manage student records and data with Python.</p><br><span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+<div class="card"><small style="color:#c084fc">PROJECT // 03</small><h3 style="margin:12px 0">Weather App</h3><p class="muted">A beautiful weather app that shows live weather using API.</p><br><span class="tag">JavaScript</span><span class="tag">API</span></div>
+<div class="card"><small style="color:#c084fc">PROJECT // 04</small><h3 style="margin:12px 0">To-Do List App</h3><p class="muted">A clean to-do app to add, complete and delete daily tasks.</p><br><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+</div>
+</section>
+
+<section id="journey">
+<h2>My Journey.</h2>
+<p class="muted">Academic foundation and continuous learning.</p>
+<div class="grid">
+<div class="card"><b>BS Computer Science</b><p class="muted" style="margin-top:10px">Currently studying Computer Science. Learning web development, programming and problem solving.</p></div>
+<div class="card"><b>Web Development Learning</b><p class="muted" style="margin-top:10px">Learning HTML, CSS, JavaScript, Python and building real projects.</p></div>
+<div class="card"><b>Generative AI Exploration</b><p class="muted" style="margin-top:10px">Exploring AI tools, prompt engineering and how AI helps in development.</p></div>
+<div class="card"><b>Future Goal</b><p class="muted" style="margin-top:10px">To become a Full-Stack Developer and build professional websites.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let's Build<br>Something Together.</h2>
+<p class="muted" style="margin:15px 0">Have a project in mind? Let's talk!</p>
+<p><b>DIRECT EMAIL</b><br><span style="color:#d8a7ff">bismarafaqat17@gmail.com</span></p><br>
+<p><b>LOCATION</b><br>Zafarwal, Pakistan</p><br>
+<input placeholder="Your Name"><input placeholder="Your Email"><textarea rows="4" placeholder="Your Message"></textarea><br><a class="pill" href="#">Send Message</a>
+</section>
+
+<footer>© 2026 Bisma Rafaqat. All rights reserved.<br>BS Computer Science | Creative Web Developer</footer>
 </body>
 </html>
