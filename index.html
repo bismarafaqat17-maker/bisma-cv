@@ -10,37 +10,31 @@ body{background:#0b1030;color:#fff;overflow-x:hidden}
 html{scroll-behavior:smooth}
 nav{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;position:fixed;top:0;width:100%;background:rgba(11,16,48,.95);z-index:100;animation:slideDown 1s ease}
 @keyframes slideDown{from{transform:translateY(-100%)}to{transform:translateY(0)}}
-nav .logo{font-size:22px;font-weight:800;animation:pop 1s ease}
-@keyframes pop{0%{transform:scale(0)}100%{transform:scale(1)}}
-nav .links a{color:#ccc;text-decoration:none;margin:0 12px;font-size:15px;transition:.3s}
-nav .links a:hover{color:#d8a7ff;font-size:17px}
-.pill{background:#d8a7ff;color:#2a1040;padding:10px 22px;border-radius:25px;text-decoration:none;font-size:14px;font-weight:700;display:inline-block;transition:.3s;animation:pulseBtn 2s infinite}
-@keyframes pulseBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+nav .logo{font-size:22px;font-weight:800}
+nav .links a{color:#ccc;text-decoration:none;margin:0 12px;font-size:15px}
+nav .links a:hover{color:#d8a7ff}
+.pill{background:#d8a7ff;color:#2a1040;padding:10px 22px;border-radius:25px;text-decoration:none;font-size:14px;font-weight:700;display:inline-block}
 .hero{display:flex;justify-content:space-between;align-items:center;padding:150px 7% 80px;min-height:100vh}
-.hero h1{font-size:72px;line-height:.95;font-weight:900;animation:typing 2s steps(40) forwards;overflow:hidden;white-space:nowrap;border-right:4px solid #d8a7ff}
-@keyframes typing{from{width:0}to{width:100%}}
-.hero .sub{color:#d8a7ff;font-weight:700;margin:18px 0 10px;font-size:19px;animation:fadeUp 1.5s ease}
-.hero p{color:#b8bdd6;max-width:500px;line-height:1.7;animation:fadeUp 2s ease}
-@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
-.photo{width:330px;height:430px;border-radius:170px 170px 20px 20px;background:linear-gradient(180deg,#a78bfa,#3b82f6);display:flex;align-items:center;justify-content:center;font-size:120px;overflow:hidden;flex-shrink:0;animation:floatRotate 4s ease-in-out infinite;box-shadow:0 20px 60px rgba(168,85,247,.6)}
-@keyframes floatRotate{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(-12px) rotate(1deg)}50%{transform:translateY(0) rotate(0deg)}75%{transform:translateY(-12px) rotate(-1deg)}}
+.hero h1{font-size:72px;line-height:.95;font-weight:900}
+.hero .sub{color:#d8a7ff;font-weight:700;margin:18px 0 10px;font-size:19px}
+.hero p{color:#b8bdd6;max-width:500px;line-height:1.7}
+.photo{width:330px;height:430px;border-radius:170px 170px 20px 20px;object-fit:cover;flex-shrink:0;animation:float 3s ease-in-out infinite;box-shadow:0 20px 60px rgba(168,85,247,.5)}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-15px) rotate(1deg)}}
 section{padding:90px 7%}
-h2{font-size:48px;animation:fadeUp 1s ease}
+h2{font-size:48px}
 h2 span{color:#c084fc}
 .muted{color:#aab0cc;line-height:1.7}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
-.card{background:#151a45;padding:26px;border-radius:16px;transition:.4s;animation:fadeUp 1s ease}
-.card:hover{transform:translateY(-12px) scale(1.03);background:#1e2560;box-shadow:0 20px 40px rgba(168,85,247,.4)}
-.tag{display:inline-block;background:#232a5e;padding:10px 18px;border-radius:25px;font-size:14px;margin:6px;transition:.3s;animation:fadeUp 1s ease}
-.tag:hover{background:#d8a7ff;color:#000;transform:scale(1.15) rotate(-2deg)}
-.stars{color:#FFD700;font-size:22px;letter-spacing:2px;margin:10px 0;animation:pop 1.5s ease}
-input,textarea{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:none;background:#1d2450;color:#fff;transition:.3s}
-input:focus,textarea:focus{outline:2px solid #d8a7ff;transform:scale(1.02)}
-.reveal{opacity:0;transform:translateY(50px) scale(.98);transition:all .8s ease}
-.reveal.show{opacity:1;transform:translateY(0) scale(1)}
-.portfolio-big{background:linear-gradient(135deg,#1e2560,#3b1d6e);padding:30px;border-radius:20px;animation:fadeUp 1s ease}
-.badge{background:#FFD700;color:#000;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:800}
-@media(max-width:800px){.hero{flex-direction:column;text-align:center;padding-top:120px}.hero h1{font-size:42px}.photo{width:260px;height:330px;margin-top:35px}.grid{grid-template-columns:1fr}nav .links{display:none}}
+.card{background:#151a45;padding:26px;border-radius:16px;transition:.4s}
+.card:hover{transform:translateY(-10px);background:#1e2560}
+.tag{display:inline-block;background:#232a5e;padding:10px 18px;border-radius:25px;font-size:14px;margin:6px}
+.stars{color:#FFD700;font-size:20px;letter-spacing:2px;margin:10px 0}
+input,textarea{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:none;background:#1d2450;color:#fff}
+.type{overflow:hidden;white-space:nowrap;border-right:3px solid #d8a7ff;animation:typing 2.5s steps(40) forwards}
+@keyframes typing{from{width:0}to{width:100%}}
+.reveal{opacity:0;transform:translateY(40px);transition:all .8s ease}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:800px){.hero{flex-direction:column;text-align:center;padding-top:120px}.hero h1{font-size:52px}.photo{width:260px;height:330px;margin-top:35px}.grid{grid-template-columns:1fr}nav .links{display:none}}
 </style>
 </head>
 <body>
@@ -48,40 +42,31 @@ input:focus,textarea:focus{outline:2px solid #d8a7ff;transform:scale(1.02)}
 
 <div class="hero">
 <div>
-<h1>Bisma Rafaqat</h1>
+<h1 class="type">Bisma Rafaqat</h1>
 <div class="sub">Creative Designer & Developer</div>
-<p>I help brands grow with beautiful designs, websites and smart marketing. I love turning ideas into real, working projects.</p>
-<div style="margin-top:25px"><a class="pill" href="#contact">Download CV</a><a href="#contact" style="color:#fff;margin-left:15px">Work With Me →</a></div>
+<p>I help brands grow with beautiful designs, websites and smart marketing.</p>
+<div style="margin-top:25px"><a class="pill" href="#contact">Download CV</a></div>
 </div>
-<div class="photo">👩‍💻</div>
+<img class="photo" src="bisma.jpeg" alt="Bisma Rafaqat">
 </div>
 
 <section id="about" class="reveal">
 <h2>About <span>Me.</span></h2><br>
-<p class="muted">Hi, I'm Bisma Rafaqat. I have completed my Graduation and now I am working as a creative professional. I love designing, developing websites and helping businesses grow online.</p><br>
-<div class="grid">
-<div class="card"><b>🎓 EDUCATION</b><br><br><p class="muted">Graduation Completed<br>Focus on Computer, Design & Digital Skills</p></div>
-<div class="card"><b>💡 WHAT I DO</b><br><br><p class="muted">I design websites, create graphics, write content and run ads to grow brands.</p></div>
-</div>
+<p class="muted">Hi, I'm Bisma Rafaqat. I have completed my Graduation and now I am working as a creative professional.</p>
 </section>
 
 <section id="portfolio" class="reveal">
-<h2>My <span>Portfolio.</span></h2>
-<p class="muted">My international work - Dubai Clients</p><br>
-<div class="portfolio-big">
-<span class="badge">⭐ INTERNATIONAL CLIENT - DUBAI</span><br><br>
-<h3 style="font-size:28px">Dubai Clients Website Design & Meta Ads</h3><br>
-<p class="muted">I designed beautiful and professional websites for my Dubai clients. After website design, I also managed their Meta Ads and helped them grow their business online with targeted ads.</p><br>
-<p class="muted">Dubai clients were very happy with my work and they gave me excellent rating for my professional design and best ads results.</p><br>
-<div class="stars">★★★★★</div>
-<b style="font-size:19px">Rating: 5.0 / 5.0 - Dubai Clients</b><br><br>
-<span class="tag">Dubai Client</span><span class="tag">Website Design</span><span class="tag">Meta Ads</span><span class="tag">5 Star Rating</span>
+<h2>My <span>Portfolio.</span></h2><br>
+<div style="background:#151a45;padding:26px;border-radius:16px">
+<b>⭐ INTERNATIONAL CLIENT - DUBAI</b><br><br>
+<h3>Dubai Clients Website Design & Meta Ads</h3><br>
+<p class="muted">I designed beautiful websites for my Dubai clients and managed their Meta Ads. Dubai clients were very happy and gave me excellent rating.</p><br>
+<div class="stars">★★★★★</div><b>Rating: 5.0 / 5.0 - Dubai Clients</b>
 </div>
 </section>
 
 <section id="skills" class="reveal">
-<h2>My <span>Skills.</span></h2>
-<p class="muted">My complete skills list:</p><br>
+<h2>My <span>Skills.</span></h2><br>
 <span class="tag">🌐 WordPress Developer</span>
 <span class="tag">🎨 Graphic Designing</span>
 <span class="tag">✍️ Content Writing</span>
@@ -93,31 +78,22 @@ input:focus,textarea:focus{outline:2px solid #d8a7ff;transform:scale(1.02)}
 
 <section id="projects" class="reveal">
 <h2>Projects.</h2>
-<p class="muted">My best work with client ratings.</p>
 <div class="grid">
-<div class="card"><small style="color:#c084fc">PROJECT // 01 - WEB DEVELOPMENT</small><h3 style="margin:12px 0">Website Design for Client</h3><p class="muted">I designed a complete modern and responsive website for a client as a Web Developer. Clean design, fast loading and mobile friendly.</p><div class="stars">★★★★★</div><b>Rating: 5.0 / 5.0</b><p class="muted">Client Review: Very professional work!</p></div>
-<div class="card"><small style="color:#c084fc">PROJECT // 02 - GRAPHIC DESIGNING</small><h3 style="margin:12px 0">Social Media Post Design</h3><p class="muted">I created beautiful and attractive social media posts for a brand. Eye-catching design that increased engagement.</p><div class="stars">★★★★★</div><b>Rating: 5.0 / 5.0</b><p class="muted">Client Review: Amazing designs, loved it!</p></div>
-<div class="card"><small style="color:#c084fc">PROJECT // 03 - META ADS</small><h3 style="margin:12px 0">Meta Ads Campaign</h3><p class="muted">I managed a Meta Ads campaign for a business to increase sales and reach. Targeted audience, best results in low budget.</p><div class="stars">★★★★☆</div><b>Rating: 4.9 / 5.0</b><p class="muted">Client Review: Great results, highly recommended!</p></div>
+<div class="card"><b>PROJECT 01 - WEB DEVELOPMENT</b><h3>Website Design for Client</h3><div class="stars">★★★★★</div><b>Rating: 5.0 / 5.0</b></div>
+<div class="card"><b>PROJECT 02 - GRAPHIC DESIGNING</b><h3>Social Media Post Design</h3><div class="stars">★★★★★</div><b>Rating: 5.0 / 5.0</b></div>
+<div class="card"><b>PROJECT 03 - META ADS</b><h3>Meta Ads Campaign</h3><div class="stars">★★★★☆</div><b>Rating: 4.9 / 5.0</b></div>
 </div>
 </section>
 
 <section id="contact" class="reveal">
-<h2>Contact <span>Me.</span></h2>
-<p class="muted" style="margin:15px 0">Have a project in mind? Let's talk!</p>
-<div class="grid">
-<div>
+<h2>Contact <span>Me.</span></h2><br>
 <p><b>📞 CONTACT NUMBER</b><br><span style="color:#d8a7ff;font-size:20px;font-weight:700">03265812789</span></p><br>
 <p><b>📧 GMAIL</b><br><span style="color:#d8a7ff">bismarafaqat17@gmail.com</span></p><br>
-<p><b>📍 LOCATION</b><br>Zafarwal, Pakistan</p>
-</div>
-<div>
+<p><b>📍 LOCATION</b><br>Zafarwal, Pakistan</p><br>
 <input placeholder="Your Name"><input placeholder="Your Email"><textarea rows="4" placeholder="Your Message"></textarea><br><a class="pill" href="#">Send Message</a>
-</div>
-</div>
 </section>
 
 <footer>© 2026 Bisma Rafaqat. All rights reserved.</footer>
-
 <script>
 const els=document.querySelectorAll('.reveal');
 const obs=new IntersectionObserver((e)=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')})},{threshold:0.1});
